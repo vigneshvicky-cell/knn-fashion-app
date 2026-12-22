@@ -1,8 +1,7 @@
 import { useRef, useState } from "react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8000/predict";
-
+const API = "https://knn-fashion-app.onrender.com/predict";
 const shards = Array.from({ length: 16 }, (_, i) => ({
   left: `${(i * 37) % 100}%`,
   top: `${(i * 53) % 100}%`,
