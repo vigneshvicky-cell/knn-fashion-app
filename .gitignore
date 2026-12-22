@@ -1,0 +1,5 @@
+archive (11)/
+knn_model.joblib
+.ipynb_checkpoints/
+__pycache__/
+node_modules/
